@@ -8,4 +8,4 @@ A Small RUST project. This is a CLI application that reads a specified file's co
 cargo run -- {file path}
 ```
 
-{file path} is the specified file to read the content of. Replace {file path} with a file path.
+_{file path}_ is the specified file to read the content of. Replace {file path} with a file path.
